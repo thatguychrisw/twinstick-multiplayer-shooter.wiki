@@ -18,3 +18,13 @@
 - Control scheme would work great for mobile
 - Like the overall style of the sprites
 
+![](https://s.aolcdn.com/hss/storage/midas/54c9cd0e18edfab524ab75f0f6bec58b/203088252/nuclearth.png)
+- Color projectiles 
+- Pixel style is nice
+- Like the old school health bar
+
+![](http://www.brashgames.co.uk/wp-content/uploads/2018/05/27143822357_e45b93fbcd_o.png)
+- Like the angle of the gameplay
+- Colorful player number representation 
+- Combo meter
+- Interesting way to show button abilities (see [Control Scheme](https://github.com/thatguychrisw/twinstick-multiplayer-shooter#control-scheme))
